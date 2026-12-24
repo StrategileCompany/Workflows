@@ -1,0 +1,27 @@
+{
+  "apiVersion": "company-os/v1",
+  "kind": "ProjectProfile",
+  "projectId": "Workflows",
+  "repo": "StrategileCompany/Workflows",
+  "stack": {
+    "database": null,
+    "frontend": null,
+    "backend": "github-actions"
+  },
+  "hosting": {
+    "frontend": null,
+    "backend": "github-actions",
+    "database": null
+  },
+  "domains": [],
+  "stores": [],
+  "providers": [
+    "provider.github.strategilecompany"
+  ],
+  "publishedWith": {
+    "account": null,
+    "tool": "push na main; os outros repositorios chamam os workflows daqui por workflow_call"
+  },
+  "_nota": "Ficha do projeto. Repositorio publico: aqui so entra informacao que ja e publica, nunca cliente, receita, custo, conta ou acesso. null = nao se aplica ou ainda nao foi dito.",
+  "_medido": "2026-12-24: README: workflows reutilizaveis e Terraform de Azure. Nao e um produto publicado."
+}
